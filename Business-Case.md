@@ -60,9 +60,9 @@ These results will be compared against the expected costs of running the busines
 ## 7. Risks and Mitigation
 | Risk | Impact | Mitigation |
 |------|--------|------------|
-| [Market Volatility] | The daily sentiment of the market can change volatility depending on current events | Review Bloomberg news, FOMC Meeting dates to avoid trading for the day |
-| [Business risk 2] | | |
-| [Business risk 3] | | |
+| Market Volatility | The daily sentiment of the market can change volatility depending on current events | Review Bloomberg news, FOMC Meeting dates to avoid trading for the day |
+| risk 2 tbd | | |
+| risk 3 tbd | | |
 
 **Analysis limitation:** The backtest covers only the EMA rules. Supertrend, Fair Value Gaps, and Support/Resistance levels are excluded, so live results could differ from backtest results.
 
