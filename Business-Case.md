@@ -51,7 +51,7 @@ Costs assume a single-member LLC (see Assumptions).
 | TradingView Plus plan | $360 | Yearly |
 | CME real-time market data (TradingView add-on) | $7 | Monthly |
 | Tradovate (broker) platform fee | $0 | Monthly |
-| Commissions (all-in, Tradovate Free plan) | MES & MYM : $0.94 per side / $1.88 per round trip (per contract) | Per trade (monthly total pending backtest) |
+| Commissions (all-in, Tradovate Free plan) | MES : $0.94 per side / $1.88 per round trip (per contract) | Per trade (monthly total pending backtest) |
 | Internet | $65 | Monthly |
 | Equipment | $0 (using current laptop) | N/A |
 | Trading capital | $2,500 | One-time |
@@ -98,5 +98,5 @@ If the recommendation is "go," the next steps are:
 **Constraints**
 - Trading only occurs between 9:30am and 3:00pm
 - Max daily loss of $250
-- 1 contract per trade, micros only (MES and MYM)
+- 1 contract per trade, micros only (MES)
 - Starting capital of $2,500
