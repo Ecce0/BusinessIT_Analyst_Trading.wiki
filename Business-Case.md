@@ -76,7 +76,7 @@ Costs assume a single-member LLC (see Assumptions).
 | Strategy is unprofitable or only breaks even | Medium | Use the phased launch; compare results against the business objectives monthly; make a go/no-go decision at day 45 |
 | Tax surprises (first business) | High | Meet with a CPA before launching; set aside a fixed percentage of profits each quarter for estimated tax payments |
 
-**Analysis limitation:** The backtest covers only the EMA rules. Supertrend, Fair Value Gaps, and Support/Resistance levels are excluded, so live results could differ from backtest results.
+**Analysis limitation:** The backtest covers only the EMA rules. Supertrend, Fair Value Gaps, and Support/Resistance levels are excluded, so live results could differ from backtest results. Also, The stop-loss ladder was simplified for testing, so live results could differ further from backtest results.
 
 ## 8. Recommendation
 (pending backtest)
