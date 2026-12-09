@@ -10,6 +10,12 @@ Strategy A earned $1,434 with the worst drawdown of $333, which is $4.31 earned 
 | Win rate | 51.6% | 36.8% |
 | Longest losing streak | 3 | 5 |
 
+## Strategy A
+![Strategy A](https://github.com/Ecce0/BusinessIT_Analyst_Trading/blob/main/StrategyA.png?raw=true)
+
+## Strategy B
+![Strategy B](https://github.com/Ecce0/BusinessIT_Analyst_Trading/blob/main/StrategyB.png?raw=true)
+
 
 ## Strategies Compared
 | Input | Strategy A | Strategy B |
