@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Business Case](Business Case)
 * [Getting Started](Getting-Started)
   * [Installation](Installation)
   * [Configuration](Configuration)
