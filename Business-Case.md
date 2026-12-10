@@ -93,19 +93,20 @@ The business breaks even at about $170–$190 per month in trading profit. The b
 ## 9. Implementation Plan
 The recommendation is a "conditional go." The next steps are:
 
-**Phase 1: Paper trade (45 days)**
+**Stage 1: Paper trade (45 days)**
 1. Trade with paper money in TradingView for 45 days, using the same EMA rules and unchanged settings
 2. Log every trade in a structured format from day 1 to support future performance analysis (see Phase 2: SQL)
 
-**Phase 2: Decision checkpoint (day 45)**
+**Stage 2: Decision checkpoint (day 45)**
 3. Review and analyze the PnL (profits and losses) against the business objectives: a $2,000/month pace (about $3,000 over 45 days), profit factor of at least 2.0, max drawdown no larger than $750, and the $250 daily loss limit followed on every trading day
 4. If the objectives are met, move to Phase 3. If they're not, pause and reassess before spending money on an LLC and a funded account
 
-**Phase 3: Launch (only if "go")**
+**Stage 3: Launch (only if "go")**
 5. Form a single-member LLC in North Carolina
 6. Set up business accounts: business name, EIN, business email, business bank account, business brokerage account, and business trading platform account
 7. Meet with a CPA to plan for quarterly estimated tax payments before trading live
-8. Fund the account with $2,500 and trade live for 45 days with 1 contract, confirming 3 months in a row at $2,000/month over time
+8. Fund the account with $2,500 and trade live with 1 contract, tracking progress toward the objective of 3 months in a row at $2,000/month
+
 ## 10. Assumptions and Constraints
 
 **Assumptions**
