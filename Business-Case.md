@@ -1,7 +1,7 @@
 # Business Case: Turning a Trading Hobby into a Small Business
 
 ## 1. Executive Summary
-This business case evaluates whether an intraday futures trading strategy can support turning my trading hobby into a small business. It compares three options, outlines the expected costs, benefits, and risks, and uses backtest results to support a final go/no-go recommendation.
+This business case evaluates whether an intraday futures trading strategy can support turning my trading hobby into a small business. It compares three options, outlines the expected costs, benefits, and risks, and uses backtest results to support a final go/no-go recommendation. The recommendation is a conditional go: paper trade for 45 days before risking capital.
 
 ## 2. Problem / Opportunity Statement
 **Problem:** I enjoy trading, but I've yet to gather evidence that my strategy is actually profitable, or at least consistent enough, to support a business. Without this evidence, blindly continuing could turn trading into an expensive hobby rather than a source of income.
@@ -51,21 +51,29 @@ Costs assume a single-member LLC (see Assumptions).
 | TradingView Plus plan | $360 | Yearly |
 | CME real-time market data (TradingView add-on) | $7 | Monthly |
 | Tradovate (broker) platform fee | $0 | Monthly |
-| Commissions (all-in, Tradovate Free plan) | MES : $0.94 per side / $1.88 per round trip (per contract) | Per trade (monthly total pending backtest) |
+| Commissions (all-in, Tradovate Free plan) | MES : $0.94 per side / $1.88 per round trip (per contract) | Avg $19.43 monthly |
 | Internet | $65 | Monthly |
 | Equipment | $0 (using current laptop) | N/A |
 | Trading capital | $2,500 | One-time |
 
-- **Total Startup Cost:** $2,985 (LLC filing $125 + trading capital $2,500 + TradingView Plus $360)
-- **Total Monthly Cost:** $72 (CME data $7 + internet $65), plus commissions
-- **Total Yearly Operating Cost:** $1,876–$2,176, plus commissions
+- **Total Startup Cost:** $2,625 (LLC filing $125 + trading capital $2,500). TradingView Plus is counted in the yearly operating cost. The $2,500 is trading capital, not an expense.
+- **Total Monthly Cost:** $72 (CME data $7 + internet $65), plus commission $19.43
+- **Total Yearly Operating Cost:** $1,876–$2,176, plus commissions $233.16
 
 ### Expected Benefits
-- **Financial:** Expected net profit after costs (pending backtest)
-- **Non-financial:** A more refined structure for trading, discipline, and progress toward self-employment
+- **Financial:** In the backtest, the strategy averaged about $478/month after trading costs, compared with about $170–$190/month in business costs. This means it covered its costs on average, but it didn't meet my $2,000/month goal (best month: $961). Profits improved each month (-$162, $636, $961), but 3 months isn't enough data to estimate income, so I'll treat any income as supplemental until paper trading shows otherwise.
+- **Non-financial:** A more refined structure for trading, discipline, and progress toward self-employment (or employment as an IT/Business Analyst per this project)
 
 ### Return on Investment (ROI)
-[pending backtest]
+ROI is shown as 3 scenarios instead of one forecast, because the backtest covers only 3 months. Trading results are after commissions. Year-1 business costs are $2,001–$2,301 (LLC filing, tax preparation, TradingView, data, and internet).
+
+| Scenario | Monthly trading profit | Yearly trading profit | Year-1 profit after business costs |
+|---|---|---|---|
+| Weak (like September) | -$162 | -$1,944 | -$3,945 to -$4,245 |
+| Backtest average | $478 | $5,736 | $3,435 to $3,735 |
+| Business objective | $2,000 | $24,000 | $21,699 to $21,999 |
+
+The business breaks even at about $170–$190 per month in trading profit. The backtest avg is above that, and September's result is below it, which is why I recommend paper trading before risking capital.
 
 ## 7. Risks and Mitigation
 
@@ -75,19 +83,29 @@ Costs assume a single-member LLC (see Assumptions).
 | Loss of starting capital ($2,500) | High | Follow the $250 daily loss limit; pause trading if drawdown reaches $750; sit out choppy market days |
 | Strategy is unprofitable or only breaks even | Medium | Use the phased launch; compare results against the business objectives monthly; make a go/no-go decision at day 45 |
 | Tax surprises (first business) | High | Meet with a CPA before launching; set aside a fixed percentage of profits each quarter for estimated tax payments |
+| Backtest results don't hold up in live trading (settings were tuned on the same 3 months; small sample of 31 trades) | High | Paper trade the same rules, unchanged, for 45 days before risking capital; don't change settings during the test |
 
-**Analysis limitation:** The backtest covers only the EMA rules. Supertrend, Fair Value Gaps, and Support/Resistance levels are excluded, so live results could differ from backtest results. Also, The stop-loss ladder was simplified for testing, so live results could differ further from backtest results.
+**Analysis limitation:** The backtest covers only the EMA rules. Supertrend, Fair Value Gaps, and Support/Resistance levels are excluded, so live results could differ from backtest results. Also, the stop-loss ladder was simplified for testing, so live results could differ further from backtest results.
 
 ## 8. Recommendation
-(pending backtest)
+**Conditional go.** The strategy met 3 out of 4 objectives (profit factor 2.95, max drawdown $333, daily loss limit followed), but it did not reach $2,000/month; my best month was $961. Because the backtest covers only three months in a downtrend market, I recommend paper trading the same EMA rules for 45 days before risking my own capital. I'll move to live trading only if the paper results meet the objectives at a $2,000/month pace (about $3,000 over the 45 days). If they don't, I'll pause and reassess before spending money on an LLC and a funded account.
 
 ## 9. Implementation Plan
-If the recommendation is "go," the next steps are:
-1. Form a single-member LLC in North Carolina
-2. Set up business accounts: business name, EIN, business email, business bank account, business brokerage account, and business trading platform account
-3. Meet with a CPA to plan for quarterly estimated tax payments
-4. Log trade results in a structured format to support future performance analysis (see Phase 2: SQL)
+The recommendation is a "conditional go." The next steps are:
 
+**Phase 1: Paper trade (45 days)**
+1. Trade with paper money in TradingView for 45 days, using the same EMA rules and unchanged settings
+2. Log every trade in a structured format from day 1 to support future performance analysis (see Phase 2: SQL)
+
+**Phase 2: Decision checkpoint (day 45)**
+3. Review and analyze the PnL (profits and losses) against the business objectives: a $2,000/month pace (about $3,000 over 45 days), profit factor of at least 2.0, max drawdown no larger than $750, and the $250 daily loss limit followed on every trading day
+4. If the objectives are met, move to Phase 3. If they're not, pause and reassess before spending money on an LLC and a funded account
+
+**Phase 3: Launch (only if "go")**
+5. Form a single-member LLC in North Carolina
+6. Set up business accounts: business name, EIN, business email, business bank account, business brokerage account, and business trading platform account
+7. Meet with a CPA to plan for quarterly estimated tax payments before trading live
+8. Fund the account with $2,500 and trade live for 45 days with 1 contract, confirming 3 months in a row at $2,000/month over time
 ## 10. Assumptions and Constraints
 
 **Assumptions**
