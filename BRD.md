@@ -58,6 +58,7 @@ Each requirement traces back to where the need came from.
 | BR-12 | Assumption: S Corp revisited at higher profits | Business Case |
 
 ## 7. Assumptions and Constraints
+See the [Business Case (Section 10)](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Business-Case#10-assumptions-and-constraints) and [Business Rules (Backtest Rules)](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Backtest-Results).
 - Costs assume a single-member LLC
 - Backtest results reasonably reflect live trading
 - 1 contract per trade, MES only, starting capital of $2,500
