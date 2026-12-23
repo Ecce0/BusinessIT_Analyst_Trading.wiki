@@ -7,7 +7,7 @@
 | FR-04 | The TradingView dashboard must show daily P&L after each closed trade | BR-01 | Must |
 | FR-05 | The dashboard must alert me when daily losses reach $250 | BR-01 | Must |
 | FR-06 | The trade log must track running drawdown and flag when it reaches $750 | BR-06 | Must |
-| FR-07 | Power BI must show weekly P&L against the $2,000/month pace (about $3,000 by day 45) | BR-05 | Should |
+| FR-07 | Tableau Public must show weekly P&L against the $2,000/month pace (about $3,000 by day 45) | BR-05 | Should |
 | FR-08 | The journal must record weekly lessons, missed opportunities, and rule breaks | BR-02, BR-03 | Should |
 | FR-09 | The trade log must total net profit by quarter to support tax set-asides | BR-07, BR-08 | Should |
 
