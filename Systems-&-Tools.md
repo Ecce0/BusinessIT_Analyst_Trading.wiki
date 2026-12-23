@@ -7,7 +7,7 @@
 | Pine Script strategy | Backtests the strategy against the business rules | Trade list, profit factor, win rate, drawdown | Included with TradingView | A coding error could produce wrong results | Manually check trades against the Business Rules |
 | Trade log (Excel) | Records every trade (BR-02) | Date, direction, entry, exit, stop, P&L | Free | Lose trade history and the data for reviews | Export trade history from Tradovate |
 | Journal | Weekly review of missed opportunities, bad habits, and what's working | Notes and lessons for the week | Free | Can't tell whether the strategy is working or rules are followed | Review trades in Tradovate's trade history |
-| Power BI | Visualizes trade performance (KPI Dashboard) | Reads the trade log; shows P&L, win rate, drawdown | Free (Power BI Desktop) | No visual view of performance | Excel charts |
+| Tableau Public | Visualizes trade performance (KPI Dashboard) | Reads the trade log; shows P&L, win rate, drawdown | Free (Power BI Desktop) | No visual view of performance | Excel charts |
 | Lucidchart | Documents process maps | Process steps and decisions | Free plan (3-document limit) | Lose access to editable diagrams | Exported PNGs stored in GitHub; draw.io |
 | GitHub | Hosts project documentation and version history | README, wiki pages, images | Free | Lose the portfolio and its history | Keep local copies of the repo and wiki |
 | SQL database (Phase 2) | Stores the trade log in tables for querying | Trades (date, entry, exit, P&L) | Free | Can't query trade history | Excel trade log |
