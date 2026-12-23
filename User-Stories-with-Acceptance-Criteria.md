@@ -22,7 +22,7 @@ As a Trader, I want to know when my account drawdown reaches $750, so that I pau
 
 **US-05 | Day-45 decision** (FR-07)
 As a Business Owner, I want to see my paper trading results against the $2,000/month pace, so that I can make the go/no-go decision at day 45.
-- Given 45 days of paper trading are complete, when I open the Power BI dashboard, then it shows total P&L against the $3,000 target
+- Given 45 days of paper trading are complete, when I open the Tableau Public dashboard, then it shows total P&L against the $3,000 target
 - Given the dashboard is open, when I review it, then it shows profit factor, max drawdown, and loss-limit compliance next to each objective
 
 **US-06 | Backup trade exit** (NFR-03)
